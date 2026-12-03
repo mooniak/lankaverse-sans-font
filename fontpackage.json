@@ -16,8 +16,7 @@
   "tier": "free",
   "channels": [
     "canary",
-    "dev",
-    "release"
+    "dev"
   ],
   "versions_provider": "tags",
   "repository": {
